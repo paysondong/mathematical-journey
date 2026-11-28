@@ -2,6 +2,8 @@
 
 ## 2026-11-28
 
+Added the `problem-solving/` collection: six English problem notes, a study workflow, reproducible computational checks, and the full 31-page Word guide. Unproved classifications, unevaluated counts, and the unresolved orchard optimum are explicitly labelled.
+
 Initial collection prepared for Payson's Mathematical Journey:
 
 - Added expositions on cyclic differences and backward induction.

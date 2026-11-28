@@ -8,6 +8,7 @@ I am interested in how an experiment becomes a mathematical argument: which patt
 
 | Read | Question | Status |
 | --- | --- | --- |
+| [Six-problem study collection](problem-solving/README.md) | How do we turn an exploratory problem into a rigorous answer? | Six detailed notes, a study workflow, computational checks, and a 31-page Word guide |
 | [Four cyclic differences](cyclic-differences.md) | Why do four nonnegative integers eventually become four zeros? | Expository proof, with a generalization to powers of two |
 | [A game solved backwards](backward-induction.md) | How can a strategy work against every opponent's move? | Complete finite decision procedure |
 | [Exact checks for a rational-semiring equation](crowdmath-exact-checks.md) | What does a finite search actually establish about an atom problem? | Reproduced finite computation; the general IDF question is not settled here |
@@ -30,7 +31,7 @@ The checked-in JSON files include the parameters, exact solutions, number of can
 
 Each substantial note begins with a precise question and the tools needed to understand it. It then develops a strategy, gives the argument or computation, and ends with checks and a next question. Standard results and explanations are labelled as exposition. Computational evidence is accompanied by its finite bounds.
 
-The current release contains two learning notes and one CrowdMath computation. It is a starting collection, not a claim that all earlier material has been reviewed or archived here.
+The current release contains two introductory learning notes, a six-problem study collection, and one CrowdMath computation. It is a starting collection, not a claim that all earlier material has been reviewed or archived here.
 
 Corrections are welcome through an issue with the relevant statement, a counterexample or calculation, and a proposed correction when possible.
 
