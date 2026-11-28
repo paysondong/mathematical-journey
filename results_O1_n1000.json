@@ -1,0 +1,52 @@
+{
+  "candidate_triples_tested": 869351,
+  "elapsed_seconds": 24.86148574994877,
+  "method": "exact integer arithmetic; unique top-down base-10 digit recovery",
+  "odd_parts_tested": [
+    1
+  ],
+  "parameters": {
+    "max_n": 1000,
+    "max_odd": 1
+  },
+  "solutions": [
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [],
+      "element": "2/1",
+      "n": 0,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 1
+    },
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [
+        5
+      ],
+      "element": "8/5",
+      "n": 1,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 4
+    }
+  ],
+  "solutions_not_immediately_reducible_by_q": [
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [],
+      "element": "2/1",
+      "n": 0,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 1
+    },
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [
+        5
+      ],
+      "element": "8/5",
+      "n": 1,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 4
+    }
+  ]
+}
