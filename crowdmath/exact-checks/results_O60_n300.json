@@ -1,0 +1,98 @@
+{
+  "candidate_triples_tested": 1881908,
+  "elapsed_seconds": 12.769786500139162,
+  "method": "exact integer arithmetic; unique top-down base-10 digit recovery",
+  "odd_parts_tested": [
+    1,
+    3,
+    7,
+    9,
+    11,
+    13,
+    17,
+    19,
+    21,
+    23,
+    27,
+    29,
+    31,
+    33,
+    37,
+    39,
+    41,
+    43,
+    47,
+    49,
+    51,
+    53,
+    57,
+    59
+  ],
+  "parameters": {
+    "max_n": 300,
+    "max_odd": 60
+  },
+  "solutions": [
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [],
+      "element": "2/1",
+      "n": 0,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 1
+    },
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [
+        5
+      ],
+      "element": "8/5",
+      "n": 1,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 4
+    },
+    {
+      "O": 3,
+      "digits_d0_through_d_n_minus_1": [
+        0,
+        5
+      ],
+      "element": "12/25",
+      "n": 2,
+      "q_divisible_from_leading_zero_digit": true,
+      "v": 4
+    },
+    {
+      "O": 9,
+      "digits_d0_through_d_n_minus_1": [
+        0,
+        0,
+        5
+      ],
+      "element": "18/125",
+      "n": 3,
+      "q_divisible_from_leading_zero_digit": true,
+      "v": 4
+    }
+  ],
+  "solutions_not_immediately_reducible_by_q": [
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [],
+      "element": "2/1",
+      "n": 0,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 1
+    },
+    {
+      "O": 1,
+      "digits_d0_through_d_n_minus_1": [
+        5
+      ],
+      "element": "8/5",
+      "n": 1,
+      "q_divisible_from_leading_zero_digit": false,
+      "v": 4
+    }
+  ]
+}
