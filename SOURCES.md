@@ -7,7 +7,9 @@
 - [Research Log 8](https://artofproblemsolving.com/community/c5079831h3940847_research_log_8_exact_checks_for_the_idf_equation_in_n_031075), posted under `ppdppd` on 20 November 2026, records the exact finite computation packaged here.
 - [Research Log 7](https://artofproblemsolving.com/community/c5079831h3926229), background on the same rational semiring.
 
-The present archive records the November 20 calculation. It does not claim to summarize every later forum update or establish the complete IDF classification.
+- [Research Log 9](https://artofproblemsolving.com/community/c5079831h3951152_research_log_9_a_finite_test_for_splitting_1_in_rational_semirings) and [reply #2](https://artofproblemsolving.com/polymath/mitprimes2026/f/c4514724h3951089_a_test_for_unit_fractions_in_nqr_they_appear_exactly_when_1_is_not_an_addit), posted on 12 December 2026, address the degree question. See the [proof and related work](crowdmath/unit-fractions/README.md#sources-and-limits).
+
+The archive covers selected contributions. It does not claim to summarize every later forum update or establish the complete IDF classification.
 
 ## Learning notes
 
