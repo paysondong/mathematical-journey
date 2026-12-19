@@ -1,0 +1,66 @@
+[
+  {
+    "digits": [
+      0,
+      5,
+      7
+    ],
+    "max_by_depth": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      32,
+      50,
+      77,
+      117,
+      176,
+      268,
+      406,
+      609,
+      923,
+      1389,
+      2104,
+      3165
+    ],
+    "first_max_state": 180239,
+    "number_of_states": 262144,
+    "sum_of_counts": 387420489,
+    "independent_counts_agree": true
+  },
+  {
+    "digits": [
+      0,
+      5,
+      10
+    ],
+    "max_by_depth": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      12,
+      19,
+      30,
+      46,
+      69,
+      105,
+      159,
+      240,
+      361,
+      545,
+      819,
+      1231,
+      1850,
+      2775
+    ],
+    "first_max_state": 2816,
+    "number_of_states": 262144,
+    "sum_of_counts": 387420489,
+    "independent_counts_agree": true
+  }
+]

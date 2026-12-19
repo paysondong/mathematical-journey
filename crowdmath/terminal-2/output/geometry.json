@@ -1,0 +1,25 @@
+{
+  "prefix_count_at_12": {
+    "5": 50,
+    "7": 37,
+    "11": 111,
+    "13": 33,
+    "17": 97,
+    "19": 98,
+    "23": 89,
+    "29": 29,
+    "31": 97,
+    "1093": 62
+  },
+  "geometry": {
+    "strip_sets": 91,
+    "determinants": 9188,
+    "nonzero_determinants": 8409,
+    "largest_first_collinear_depth": 4,
+    "nonsingleton_classes": 1428,
+    "max_slots": 48,
+    "long_classes": 116,
+    "long_classes_with_t_above_d": 4
+  },
+  "exponent_checks": true
+}

@@ -1,0 +1,38 @@
+{
+  "odd_parts": 266,
+  "degree_limit": 10000000,
+  "other_limit": 10000000,
+  "small_hits": [
+    {
+      "O": 1,
+      "n": 1,
+      "v": 4,
+      "digits": "5"
+    },
+    {
+      "O": 163,
+      "n": 4,
+      "v": 6,
+      "digits": "5005"
+    },
+    {
+      "O": 451,
+      "n": 4,
+      "v": 5,
+      "digits": "7005"
+    },
+    {
+      "O": 179,
+      "n": 5,
+      "v": 10,
+      "digits": "77005"
+    }
+  ],
+  "shallow_modulus": 9765625,
+  "deep_modulus": 476837158203125,
+  "shallow_residues": 24,
+  "deep_residues": 2089,
+  "overcounted_exponent_cases": 7979984040,
+  "shallow_candidates": 24535,
+  "deep_candidates": []
+}

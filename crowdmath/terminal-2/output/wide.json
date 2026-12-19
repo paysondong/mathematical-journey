@@ -1,0 +1,43 @@
+{
+  "limit": 10000000,
+  "odd_part_bound": 1000,
+  "odd_parts": 266,
+  "degree_odd_part_pairs": 2660000000,
+  "direct_through": 21,
+  "depths": [
+    16,
+    22
+  ],
+  "residue_counts": [
+    272,
+    3132
+  ],
+  "shallow_count": 11,
+  "deep_count": 0,
+  "hits": [
+    {
+      "O": 1,
+      "n": 1,
+      "v": 4,
+      "digits": "5"
+    },
+    {
+      "O": 163,
+      "n": 4,
+      "v": 6,
+      "digits": "5005"
+    },
+    {
+      "O": 451,
+      "n": 4,
+      "v": 5,
+      "digits": "7005"
+    },
+    {
+      "O": 179,
+      "n": 5,
+      "v": 10,
+      "digits": "77005"
+    }
+  ]
+}
